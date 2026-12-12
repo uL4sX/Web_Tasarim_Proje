@@ -278,3 +278,68 @@ html {
 .gitar-not a:hover {
   text-decoration: underline;
 }
+/* Ana Sayfa Tarihçe Bölümü */
+.tarihce-bolumu {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px 20px;
+}
+
+.tarihce-baslik {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.tarihce-baslik h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.tarihce-baslik p {
+    color: #555;
+    font-size: 16px;
+}
+
+.tarihce-kartlar {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarihce-kart {
+    flex: 1;
+    min-width: 220px;
+    background-color: #fafafa;
+    padding: 25px 20px;
+    border-radius: 12px;
+    border-top: 4px solid red;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.tarihce-kart:hover {
+    transform: translateY(-5px);
+}
+
+.tarihce-kart .yil {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: bold;
+    color: red;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tarihce-kart h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.tarihce-kart p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
