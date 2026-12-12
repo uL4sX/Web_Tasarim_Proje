@@ -1,0 +1,120 @@
+.sss-container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.sss-baslik {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.sss-baslik h1 {
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 12px;
+}
+
+.sss-baslik p {
+    font-size: 16px;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Kategori Başlıkları */
+.sss-kategori {
+    margin-bottom: 40px;
+}
+
+.sss-kategori h2 {
+    font-size: 22px;
+    color: #222;
+    margin-bottom: 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e60000;
+    display: inline-block;
+}
+
+.sss-item {
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    padding: 18px 22px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    border-left: 4px solid #e60000;
+    transition: box-shadow 0.2s ease;
+}
+
+.sss-item:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.sss-item summary {
+    font-weight: bold;
+    font-size: 16px;
+    color: #222;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.sss-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.sss-item summary::after {
+    content: "+";
+    font-size: 22px;
+    font-weight: bold;
+    color: #e60000;
+    line-height: 1;
+}
+
+.sss-item[open] summary::after {
+    content: "−";
+}
+
+.sss-item p {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #eee;
+    color: #555;
+    line-height: 1.7;
+    font-size: 15px;
+}
+:root {
+    interpolate-size: allow-keywords;
+}
+
+.sss-item::details-content {
+    opacity: 0;
+    block-size: 0;
+    overflow-y: clip;
+    transition: content-visibility 0.35s allow-discrete,
+                opacity 0.35s ease,
+                block-size 0.35s ease;
+}
+
+.sss-item[open]::details-content {
+    opacity: 1;
+    block-size: auto;
+}
+
+.sss-item summary::after {
+    content: "+";
+    font-size: 24px;
+    font-weight: bold;
+    color: #e60000;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+.sss-item[open] summary::after {
+    content: "+";
+    transform: rotate(45deg);
+}

@@ -18,7 +18,6 @@ body {
   margin: 0 auto;
 }
 
-/* Üst Menü (Her Sayfada Sabit) */
 header {
   position: sticky;
   top: 0;
@@ -197,7 +196,6 @@ header {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
 }
 
-/* Ana Sayfa Tarihçe Bölümü */
 .tarihce-bolumu {
   max-width: 1200px;
   margin: 40px auto;
@@ -364,7 +362,6 @@ header {
   transform: translateX(4px);
 }
 
-/* Alt Not Kutusu */
 .gitar-not {
   margin-top: 40px;
   background-color: #ffffff;
@@ -397,7 +394,6 @@ header {
   text-decoration: underline;
 }
 
-/* Footer (Alt Bilgi) */
 .footer {
   background-color: #1f1f1f;
   color: #ddd;
