@@ -1,12 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f9fa;
+  color: #222;
 }
 
-.navbar {
+.konteyner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Üst Menü (Her Sayfada Sabit) */
+header {
   position: sticky;
   top: 0;
   z-index: 1000;
+}
+
+.navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -20,13 +39,13 @@ body {
   align-items: center;
   gap: 12px;
   text-decoration: none;
-  color: red;
+  color: crimson;
   font-weight: bold;
 }
 
 .logo img {
-  width: 65px;
-  height: 65px;
+  width: 60px;
+  height: 60px;
   object-fit: contain;
 }
 
@@ -34,7 +53,6 @@ body {
   font-size: 22px;
 }
 
-/* Ana Menü */
 .menu {
   display: flex;
   align-items: center;
@@ -52,6 +70,7 @@ body {
   padding: 8px 12px;
   border-radius: 6px;
   transition: 0.2s;
+  display: block;
 }
 
 .menu > li > a:hover {
@@ -74,7 +93,7 @@ body {
   background-color: #ffffff;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
   border-radius: 8px;
-  min-width: 180px;
+  min-width: 185px;
 }
 
 .alt-menu li a {
@@ -95,7 +114,7 @@ body {
   display: block;
 }
 
-
+/* Giriş Bölümü */
 .giris {
   background-color: #fafafa;
   padding: 70px 40px;
@@ -131,6 +150,39 @@ body {
 .giris-butonlar {
   display: flex;
   gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn-ana {
+  background-color: crimson;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 13px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.btn-ana:hover {
+  background-color: #b01030;
+  transform: translateY(-2px);
+}
+
+.btn-ikincil {
+  background-color: #ffffff;
+  color: #333;
+  text-decoration: none;
+  padding: 13px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: 1px solid #ddd;
+  transition: 0.25s;
+}
+
+.btn-ikincil:hover {
+  border-color: crimson;
+  color: crimson;
+  transform: translateY(-2px);
 }
 
 .giris-gorsel {
@@ -145,15 +197,81 @@ body {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
 }
 
-
-html {
-  scroll-behavior: smooth; /* Sayfa içi #id geçişini yumuşatır */
+/* Ana Sayfa Tarihçe Bölümü */
+.tarihce-bolumu {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 50px 40px;
+  scroll-margin-top: 85px;
 }
 
+.tarihce-baslik {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.tarihce-baslik h2 {
+  font-size: 32px;
+  margin: 0 0 10px 0;
+  color: #222;
+}
+
+.tarihce-baslik p {
+  color: #555;
+  font-size: 16px;
+  margin: 0;
+}
+
+.tarihce-kartlar {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tarihce-kart {
+  flex: 1;
+  min-width: 220px;
+  background-color: #ffffff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border-top: 4px solid crimson;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarihce-kart:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(220, 20, 60, 0.12);
+}
+
+.tarihce-kart .yil {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: bold;
+  color: crimson;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tarihce-kart h3 {
+  font-size: 19px;
+  margin: 0 0 10px 0;
+  color: #222;
+}
+
+.tarihce-kart p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin: 0;
+}
+
+/* Gitar Türleri Bölümü */
 .turler {
   padding: 70px 40px;
   background-color: #fafafa;
-  scroll-margin-top: 85px; /* Sticky navbar'ın başlığın üstünü kapatmasını önler */
+  scroll-margin-top: 85px;
 }
 
 .turler h2 {
@@ -232,7 +350,7 @@ html {
 }
 
 .kart-link {
-  margin-top: auto; /* Butonu kartın en altına hizalar */
+  margin-top: auto;
   display: inline-block;
   text-decoration: none;
   color: crimson;
@@ -278,68 +396,77 @@ html {
 .gitar-not a:hover {
   text-decoration: underline;
 }
-/* Ana Sayfa Tarihçe Bölümü */
-.tarihce-bolumu {
-    max-width: 1100px;
-    margin: 60px auto;
-    padding: 40px 20px;
+
+/* Footer (Alt Bilgi) */
+.footer {
+  background-color: #1f1f1f;
+  color: #ddd;
+  padding: 50px 40px 20px 40px;
+  margin-top: 40px;
 }
 
-.tarihce-baslik {
-    text-align: center;
-    margin-bottom: 35px;
+.footer-icerik {
+  max-width: 1200px;
+  margin: 0 auto 35px auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
 }
 
-.tarihce-baslik h2 {
-    font-size: 32px;
-    margin-bottom: 10px;
-    color: #222;
+.footer-bolum {
+  flex: 1;
+  min-width: 220px;
 }
 
-.tarihce-baslik p {
-    color: #555;
-    font-size: 16px;
+.footer-bolum h3 {
+  color: crimson;
+  margin: 0 0 12px 0;
+  font-size: 22px;
 }
 
-.tarihce-kartlar {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
+.footer-bolum h4 {
+  color: #ffffff;
+  margin: 0 0 12px 0;
+  font-size: 17px;
 }
 
-.tarihce-kart {
-    flex: 1;
-    min-width: 220px;
-    background-color: #fafafa;
-    padding: 25px 20px;
-    border-radius: 12px;
-    border-top: 4px solid red;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease;
+.footer-bolum p {
+  margin: 0;
+  font-size: 14.5px;
+  color: #aaa;
+  line-height: 1.6;
 }
 
-.tarihce-kart:hover {
-    transform: translateY(-5px);
+.footer-bolum ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-.tarihce-kart .yil {
-    display: inline-block;
-    font-size: 13px;
-    font-weight: bold;
-    color: red;
-    margin-bottom: 8px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+.footer-bolum ul li {
+  margin-bottom: 8px;
 }
 
-.tarihce-kart h3 {
-    font-size: 19px;
-    margin-bottom: 10px;
-    color: #222;
+.footer-bolum ul li a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 14.5px;
+  transition: 0.2s;
 }
 
-.tarihce-kart p {
-    font-size: 14px;
-    line-height: 1.6;
-    color: #555;
+.footer-bolum ul li a:hover {
+  color: crimson;
+}
+
+.footer-alt {
+  border-top: 1px solid #333;
+  padding-top: 18px;
+  text-align: center;
+  font-size: 13.5px;
+  color: #888;
+}
+
+.footer-alt p {
+  margin: 0;
 }

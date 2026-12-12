@@ -6,29 +6,32 @@
     <title>Gitar Dünyası</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body style="background-color: #f8f9fa;">
-    <nav class="navbar">
-      <div class="logo">
-        <a href="index.html">
-          <img src="Gorseller/logo.jpeg" alt="Logo" />
-          <span>Gitar Dünyası</span>
-        </a>
-      </div>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">
+            <img src="Gorseller/logo.jpeg" alt="Gitar Dünyası Logo" />
+            <span>Gitar Dünyası</span>
+          </a>
+        </div>
 
-      <ul class="menu">
-        <li><a href="index.html">Ana Sayfa</a></li>
-        <li class="dropdown">
-          <a href="#">Gitar Türleri ▾</a>
-          <ul class="alt-menu">
-            <li><a href="Sayfalar/klasik_gitar.html">Klasik Gitar</a></li>
-            <li><a href="Sayfalar/akustik_gitar.html">Akustik Gitar</a></li>
-            <li><a href="Sayfalar/bas_gitar.html">Bas Gitar</a></li>
-            <li><a href="Sayfalar/elektro_gitar.html">Elektro Gitar</a></li>
-          </ul>
-        </li>
-        <li><a href="Sayfalar/gitar_testi.html">Hangi Gitar Bana Uygun</a></li>
-      </ul>
-    </nav>
+        <ul class="menu">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li class="dropdown">
+            <a href="#gitar-turleri">Gitar Türleri ▾</a>
+            <ul class="alt-menu">
+              <li><a href="Sayfalar/klasik_gitar.html">Klasik Gitar</a></li>
+              <li><a href="Sayfalar/akustik_gitar.html">Akustik Gitar</a></li>
+              <li><a href="Sayfalar/elektro_gitar.html">Elektro Gitar</a></li>
+              <li><a href="Sayfalar/bas_gitar.html">Bas Gitar</a></li>
+            </ul>
+          </li>
+          <li><a href="#tarihce">Tarihçe</a></li>
+          <li><a href="Sayfalar/gitar_testi.html">Hangi Gitar Bana Uygun</a></li>
+        </ul>
+      </nav>
+    </header>
 
     <!-- Giriş Bölümü -->
     <section class="giris">
@@ -52,46 +55,62 @@
           </div>
         </div>
 
-        <div class="giris-gorsel" >
-          <img src="Gorseller/ana-sayfa.jpg" alt="Gitar Dünyası" id="tarihce-kartlar"/>
+        <div class="giris-gorsel">
+          <img src="Gorseller/ana-sayfa.jpg" alt="Gitar Dünyası" />
         </div>
-      </div >
-    </section >
+      </div>
+    </section>
+
     <!-- Gitarın Kısa Tarihçesi Bölümü -->
-<section class="tarihce-bolumu" >
-    <div class="tarihce-baslik">
+    <section id="tarihce" class="tarihce-bolumu">
+      <div class="tarihce-baslik">
         <h2>Gitarın Kısa Tarihçesi</h2>
-        <p>Binlerce yıllık telli çalgı geleneğinden modern sahnelere uzanan yolculuk.</p>
-    </div>
+        <p>
+          Binlerce yıllık telli çalgı geleneğinden modern sahnelere uzanan
+          yolculuk.
+        </p>
+      </div>
 
-    <div class="tarihce-kartlar">
+      <div class="tarihce-kartlar">
         <div class="tarihce-kart">
-            <span class="yil">Antik Dönem</span>
-            <h3>İlk Kökler</h3>
-            <p>Gitarın ataları, Mezopotamya ve Antik Yunan'da çalınan "kithara" ve Orta Doğu kökenli "ud" gibi telli enstrümanlara dayanır.</p>
+          <span class="yil">Antik Dönem</span>
+          <h3>İlk Kökler</h3>
+          <p>
+            Gitarın ataları, Mezopotamya ve Antik Yunan'da çalınan "kithara" ve
+            Orta Doğu kökenli "ud" gibi telli enstrümanlara dayanır.
+          </p>
         </div>
 
         <div class="tarihce-kart">
-            <span class="yil">19. Yüzyıl</span>
-            <h3>Modern Klasik Gitar</h3>
-            <p>İspanyol luthier Antonio de Torres, gövde yapısını geliştirerek bugün bildiğimiz modern klasik gitarın standartlarını belirledi.</p>
+          <span class="yil">19. Yüzyıl</span>
+          <h3>Modern Klasik Gitar</h3>
+          <p>
+            İspanyol luthier Antonio de Torres, gövde yapısını geliştirerek
+            bugün bildiğimiz modern klasik gitarın standartlarını belirledi.
+          </p>
         </div>
 
         <div class="tarihce-kart">
-            <span class="yil">1930'lar</span>
-            <h3>Elektro Devrimi</h3>
-            <p>Büyük orkestralarda gitarın sesini duyurabilmek için manyetikler geliştirildi ve ilk elektro gitarlar sahneye çıktı.</p>
+          <span class="yil">1930'lar</span>
+          <h3>Elektro Devrimi</h3>
+          <p>
+            Büyük orkestralarda gitarın sesini duyurabilmek için manyetikler
+            geliştirildi ve ilk elektro gitarlar sahneye çıktı.
+          </p>
         </div>
 
         <div class="tarihce-kart">
-            <span class="yil">1950'ler - Günümüz</span>
-            <h3>Rock ve Evrensel Dil</h3>
-            <p>Fender ve Gibson gibi efsane markalarla elektro ve bas gitar rock, blues ve pop müziğin merkezine yerleşti.</p>
+          <span class="yil">1950'ler - Günümüz</span>
+          <h3>Rock ve Evrensel Dil</h3>
+          <p>
+            Fender ve Gibson gibi efsane markalarla elektro ve bas gitar rock,
+            blues ve pop müziğin merkezine yerleşti.
+          </p>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-    <!-- Giriş alanındaki butonun href değeri bu id ile eşleşir -->
+    <!-- Gitar Türleri Bölümü -->
     <section id="gitar-turleri" class="turler">
       <div class="konteyner">
         <h2>Gitar Türleri</h2>
@@ -150,7 +169,7 @@
           </div>
 
           <div class="kart">
-            <img src="Gorseller/elektro-gitar2.jpg" alt="Elektro Gitar" />
+            <img src="Gorseller/elektro-gitar.jpg" alt="Elektro Gitar" />
             <div class="kart-icerik">
               <h3>Elektro Gitar</h3>
               <p class="kart-aciklama">
@@ -218,5 +237,42 @@
         </div>
       </div>
     </section>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="footer">
+      <div class="footer-icerik">
+        <div class="footer-bolum">
+          <h3>Gitar Dünyası</h3>
+          <p>
+            Gitar türlerini yakından tanıman, enstrümanın tarihçesini öğrenmen ve
+            tarzına en uygun gitarı seçmen için hazırlanan rehber.
+          </p>
+        </div>
+
+        <div class="footer-bolum">
+          <h4>Hızlı Bağlantılar</h4>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="#tarihce">Tarihçe</a></li>
+            <li><a href="#gitar-turleri">Gitar Türleri</a></li>
+            <li><a href="Sayfalar/gitar_testi.html">Hangi Gitar Bana Uygun?</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-bolum">
+          <h4>Gitar Türleri</h4>
+          <ul>
+            <li><a href="Sayfalar/klasik_gitar.html">Klasik Gitar</a></li>
+            <li><a href="Sayfalar/akustik_gitar.html">Akustik Gitar</a></li>
+            <li><a href="Sayfalar/elektro_gitar.html">Elektro Gitar</a></li>
+            <li><a href="Sayfalar/bas_gitar.html">Bas Gitar</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-alt">
+        <p>&copy; 2026 Gitar Dünyası | Web Tasarım Projesi</p>
+      </div>
+    </footer>
   </body>
 </html>

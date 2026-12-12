@@ -1,72 +1,219 @@
 .gitar-container {
-    max-width: 1000px;
-    margin: 40px auto;
-    padding: 20px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
 }
 
 .gitar-ust {
-    display: flex;
-    gap: 40px;
-    align-items: center;
-    flex-wrap: wrap;
-    margin-bottom: 40px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
 }
 
 .gitar-gorsel {
-    flex: 1;
-    min-width: 280px;
+  flex: 1;
+  min-width: 280px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 .gitar-gorsel img {
-    width: 100%;
-    border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-    display: block;
+  width: 100%;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.gitar-gorsel:hover img {
+  transform: scale(1.03);
 }
 
 .gitar-bilgi {
-    flex: 1.2;
-    min-width: 280px;
+  flex: 1.2;
+  min-width: 280px;
+}
+
+.tur-etiketi {
+  display: inline-block;
+  background-color: #fff0f3;
+  color: crimson;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 10px;
 }
 
 .gitar-bilgi h1 {
-    font-size: 36px;
-    margin-bottom: 15px;
-    color: #222;
+  font-size: 36px;
+  margin: 0 0 15px 0;
+  color: #222;
 }
 
 .ozet {
-    font-size: 16px;
-    line-height: 1.6;
-    color: #444;
-    margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+  margin: 0 0 20px 0;
 }
 
 .ozellikler {
-    list-style: none;
-    padding: 0;
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
 .ozellikler li {
-    background-color: #f4f4f4;
-    margin-bottom: 10px;
-    padding: 10px 15px;
-    border-radius: 8px;
+  background-color: #ffffff;
+  margin-bottom: 10px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border-left: 4px solid crimson;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ozellikler li:hover {
+  transform: translateX(6px);
+  background-color: #fff0f3;
+  box-shadow: 0 4px 12px rgba(220, 20, 60, 0.12);
+}
+
+.ozellikler li strong {
+  color: crimson;
 }
 
 .gitar-detay {
-    background-color: #fafafa;
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #eee;
+  background-color: #ffffff;
+  padding: 28px 32px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  border-top: 4px solid crimson;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gitar-detay:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
 .gitar-detay h2 {
-    margin-bottom: 12px;
-    color: #222;
+  margin: 0 0 12px 0;
+  color: #222;
 }
 
 .gitar-detay p {
-    line-height: 1.7;
-    color: #555;
+  margin: 0;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* İlk Şarkını Çal (Tab Alanı) */
+.ilk-sarki {
+  margin-top: 35px;
+  background: linear-gradient(135deg, #ffffff 0%, #fff5f7 100%);
+  border: 1px solid #f4d3da;
+  border-left: 5px solid crimson;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 4px 16px rgba(220, 20, 60, 0.06);
+}
+
+.ilk-sarki h2 {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  color: #222;
+}
+
+.ilk-sarki-aciklama {
+  margin: 0 0 18px 0;
+  color: #444;
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+
+.tab-kutusu {
+  background-color: #1f1f24;
+  color: #ffd166;
+  padding: 18px 22px;
+  border-radius: 8px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  overflow-x: auto;
+  margin: 0 0 14px 0;
+}
+
+.egzersiz-ipucu {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Alt Yönlendirme Alanı */
+.diger-turler-alan {
+  margin-top: 35px;
+  background-color: #ffffff;
+  padding: 32px 24px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.diger-turler-alan h3 {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+  color: #222;
+}
+
+.diger-turler-alan p {
+  margin: 0 0 22px 0;
+  color: #555;
+  font-size: 15px;
+}
+
+.yonlendirme-grup {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-ana-don {
+  background-color: crimson;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.btn-ana-don:hover {
+  background-color: #b01030;
+  transform: translateY(-3px);
+}
+
+.btn-yan-tur {
+  background-color: #fff0f3;
+  color: crimson;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  border: 1px solid #f4c2cc;
+  transition: all 0.25s ease;
+}
+
+.btn-yan-tur:hover {
+  background-color: crimson;
+  color: #ffffff;
+  transform: translateY(-3px);
 }
